@@ -1,0 +1,6 @@
+x = read fixed A;
+emit start(x);
+x = xor(x, 3);
+if x >= 7 then x = clip(x, 0, 6);
+x = add(x, 2);
+checkpoint finish(x);

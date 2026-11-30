@@ -1,0 +1,55 @@
+{
+  "targets": {
+    "T": {
+      "cells": 2,
+      "reverseSteps": 6
+    },
+    "L": {
+      "cells": 1,
+      "reverseSteps": 4
+    }
+  },
+  "sources": {
+    "A1": {
+      "revision": 1,
+      "value": 4
+    },
+    "A2": {
+      "revision": 2,
+      "value": 5
+    }
+  },
+  "events": [
+    {
+      "device": "bench",
+      "kind": "read",
+      "ref": "A1",
+      "run": "r1"
+    },
+    {
+      "device": "bench",
+      "kind": "emit",
+      "key": "start",
+      "run": "r1"
+    },
+    {
+      "device": "bench",
+      "kind": "signed",
+      "pc": "finish",
+      "value": 8,
+      "run": "r1"
+    },
+    {
+      "device": "site",
+      "kind": "query-before",
+      "pc": "clip",
+      "run": "r1"
+    },
+    {
+      "device": "bench",
+      "kind": "read",
+      "ref": "A2",
+      "run": "r2"
+    }
+  ]
+}
